@@ -1,0 +1,5 @@
+epc\Scripts\activate
+
+python -m epc_planner.cli --pdf ".\ornek_epc.pdf" --target D --limit 300 --data-dir ".\data" --ocr always
+
+------------------

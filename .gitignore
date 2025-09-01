@@ -1,0 +1,34 @@
+# Python genel
+__pycache__/
+*.py[cod]
+*.egg-info/
+.build/
+dist/
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+
+# Sanal ortamlar
+env/
+venv/
+.venv/
+epc/
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ortam dosyaları
+.env
+*.env
+
+# Proje çıktıları & geçici dosyalar
+combos_*.csv
+extracted.txt
+areas_debug.txt
+ocr_pages/
+*.log
+
+

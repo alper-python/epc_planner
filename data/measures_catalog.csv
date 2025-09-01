@@ -1,0 +1,20 @@
+id,category,subcat,name,applies_if,scope,effect_type,effect_value,cap,cost_min,cost_mid,cost_max,deps
+R1,shell,roof,Roof insulation 12 cm,"shell.roof in ['unknown','uninsulated']",heat,percent,0.20,0.30,3500,5000,7000,
+M1,shell,walls,External wall insulation,"shell.walls in ['unknown','uninsulated']",heat,percent,0.25,0.30,9000,14000,22000,
+F1,shell,floor,Floor insulation (basement/ground),"shell.floors in ['unknown','uninsulated']",heat,percent,0.08,0.12,3000,5000,8000,
+W1,shell,windows,Upgrade to triple glazing,"shell.windows in ['single','double_old','unknown']",heat,percent,0.15,0.15,7000,10000,14000,
+AT1,shell,airtightness,Airtightness improvements,True,heat,percent,0.06,0.07,1000,2000,3500,
+V2,ventilation,vent,Ventilation D (HRV),"systems.ventilation not in ['D','D(HRV)']",heat,percent,0.10,0.10,5000,8000,12000,airtightness!=poor
+H1,heating,heating,Condensing gas boiler,"systems.heating != 'condensing_boiler'",heat,percent,0.12,0.20,3500,5500,8500,
+H2,heating,heating,Air-to-water heat pump (LT),"systems.heating != 'hp_air_water'",heat,percent,0.50,0.50,9000,15000,23000,need_LT_dist
+D1,dhw,dhw_hp,Heat pump cylinder 200–300L,"systems.dhw != 'hp_cylinder'",dhw,percent,0.35,0.35,2500,4000,6500,
+HD1,heating_dist,heating_dist,Low-temp distribution upgrade,True,heat,percent,0.10,0.15,3000,4500,7000,
+ST1,dhw,dhw_solar,Solar thermal for DHW,"systems.dhw != 'solar_thermal'",dhw,percent,0.30,0.40,3500,5500,8000,
+P1,pv,pv,PV 3 kWp,True,total,absolute,12,,3500,4500,6000,
+P2,pv,pv,PV 6 kWp,True,total,absolute,24,,6500,8000,11000,
+P3,pv,pv,PV 9 kWp,True,total,absolute,36,,11000,14000,17000,
+P4,pv,pv,PV 12 kWp,True,total,absolute,48,,11000,13000,16000,
+P5,pv,pv,PV 15 kWp,True,total,absolute,60,,13500,16000,20000,
+P6,pv,pv,PV 18 kWp,True,total,absolute,72,,16000,19000,24000,
+P7,pv,pv,PV 21 kWp,True,total,absolute,84,,14000,17000,22000,
+P8,pv,pv,PV 24 kWp,True,total,absolute,96,,16500,20000,26000,

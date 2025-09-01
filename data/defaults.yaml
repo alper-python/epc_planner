@@ -1,0 +1,5 @@
+space_heating_share: 0.65
+dhw_share: 0.15
+other_share: 0.20
+max_combo_size: 12
+currency: EUR
